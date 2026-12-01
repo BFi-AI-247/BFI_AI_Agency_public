@@ -1,0 +1,58 @@
+{
+ "README.md": [
+  {
+   "find": "This folder is the one source of the format from now on (decision of the operator\n25.11.2026 21:40 and 21:41, `ops/mail/zwei-kanal-format/006`; order `ops/mail/zwei-kanal-format/007`). The public folder\n`legacy-rules-repo` `kanon/Zwei-Kanal-Format/` and `kanon/kanon_02_multi_agent/zwei-kanal-intern.md` are the older version 1.3 in\nGerman; they stay unchanged until the operator has approved the exact new public text (Kanon rule 7). Where the two differ, this\nfolder applies inside K4. Names of the files: old → new: `README.md` → `README.md` · `konzept.md` → `concept.md` ·\n`auftrag-vorlage.md` → `template-order.md` · `readme-vorlage.md` → `template-guide.md` · `testprotokoll-vorlage.md` →\n`template-test-report.md` · `beispiel-auftrag.md` → `example-order.md` · `beispiel-readme.md` → `example-guide.md` ·\n`beispiel-testprotokoll.md` → `example-test-report.md`.",
+   "replace": "This is version 1.4 of the format; it replaces version 1.3, which was German. The files have English names since this version."
+  },
+  {
+   "find": "Seit Fassung 1.4 liegen die Vorlagen im neuen Repo, und Block A ist englisch; Block B bleibt deutsch.",
+   "replace": "Seit Fassung 1.4 ist Block A englisch; Block B bleibt deutsch."
+  }
+ ],
+ "concept.md": [
+  {
+   "find": "Written by the agent zwei-kanal-format. English (a file that a machine loads); quotes and\nwords of the operator stay German, as they were said. The public German version 1.3 (`legacy-rules-repo`\n`kanon/Zwei-Kanal-Format/konzept.md`, stand 2026-11-23) is older and unchanged; this file is its translation with the\nchanges of 1.4 (see \"Versions\").",
+   "replace": "English; quotes and words of the operator stay German, as they were said. This file is the translation of version 1.3 (German) with the changes of 1.4 (see \"Versions\")."
+  },
+  {
+   "find": ", chat Tool_Master_1, message time, not measured; taken over from the\nskill `two-channel` Gotcha 2",
+   "replace": ""
+  },
+  {
+   "find": " (Kanon \"Language\")",
+   "replace": ""
+  },
+  {
+   "find": "Operator 25.11.2026 21:40\n(chat Tool_Master_1, message time, not measured): „Ja, schick diese info noch an secretary“ – yes to the proposal of\nTool_Master_1 (21:39): templates move to `skills/two-channel/references/`, BLOCK A English, BLOCK B German.",
+   "replace": "Decided by the operator on 25.11.2026: BLOCK A English, BLOCK B German."
+  },
+  {
+   "find": "; the header lines of a\nmessage in `ops/mail/` are written by the skill `mail` and stay as it writes them (check `message-header`: \"gemessen\").",
+   "replace": "."
+  },
+  {
+   "find": "1, chat Tool_Master_1, message time, not measured",
+   "replace": "1"
+  },
+  {
+   "find": "- **1.4** (2026-11-26, Zwei_Kanal_Format_Lauf_20261126-064026, run AgencyRun-20261126-0625; order\n  `ops/mail/zwei-kanal-format/007`) – decisions of the operator 25.11.2026 21:40 and 21:41 (see above): (1) the test report\n  is a fixed template of the format (template version 1.1: field names and words English, content as in 1.0); (2) the\n  templates, the examples, `README.md` and this concept moved from `legacy-rules-repo` `kanon/Zwei-Kanal-Format/` into\n  `skills/two-channel/references/` of K4 – the one source from now; (3) BLOCK A, the field names and the notes are English,\n  BLOCK B stays German; (4) the files have English names (see the table in `README.md`). Wording of applications 1 to 3\n  otherwise unchanged. The public folder stays at 1.3 and German until the operator approves the exact new public text\n  (Kanon rule 7); how it follows is for tool-master to recommend (order `ops/mail/tool-master/094` item 3).",
+   "replace": "- **1.4** (2026-11-26) – decisions of the operator of 25.11.2026: (1) the test report is a fixed template of the format (template version 1.1: field names and words English, content as in 1.0); (2) BLOCK A, the field names and the notes are English, BLOCK B stays German; (3) the files have English names. Wording of applications 1 to 3 otherwise unchanged."
+  },
+  {
+   "find": " (header of the skill `mail`)",
+   "replace": ""
+  },
+  {
+   "find": " (state file `ops/state/zwei-kanal-format.md`, Open 2)",
+   "replace": ""
+  },
+  {
+   "find": "- The orders in `ops/mail/` carry a line „OPERATOR'S WORDS“ in practice (Gotcha 1 of the skill `two-channel`); the\n  template of the order has no such field. Whether it becomes an optional field is for the operator to decide (proposal in\n  the state file).\n",
+   "replace": ""
+  },
+  {
+   "find": ", `kanon_02_multi_agent/zwei-kanal-intern.md`",
+   "replace": ""
+  }
+ ]
+}

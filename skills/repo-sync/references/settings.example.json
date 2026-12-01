@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "program": "example-app",
+  "repo": "example-owner/example-repo",
+  "branch": "main",
+  "repoPath": "",
+  "installDir": ".",
+  "requiredFiles": ["app/Start-Example.cmd", "app/version.txt"],
+  "excludeDirs": ["Data", "Logs", "Backup"],
+  "excludeFiles": ["*.dat", "*.log"],
+  "configDirs": ["Config"],
+  "selfFiles": ["Sync-Repo.ps1", "Sync-Repo.cmd"],
+  "stop": {
+    "file": "app/Stop-Example.cmd",
+    "args": "",
+    "timeoutSec": 60
+  },
+  "start": {
+    "file": "app/Start-Example.cmd",
+    "args": "",
+    "healthUrl": "http://127.0.0.1:18080/status",
+    "expect": "{commit7}",
+    "timeoutSec": 60
+  },
+  "keepBackups": 3,
+  "limits": { "maxFiles": 5000, "maxTotalMB": 300 }
+}

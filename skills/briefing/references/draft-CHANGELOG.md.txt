@@ -1,0 +1,19 @@
+DRAFT for tool-master (writer of CHANGELOG.md, rule 5) – by Briefing_Lauf_20261126-230808, 2026-11-26. Meant as skills/briefing/CHANGELOG.md below the line; the commit hashes are filled in by the writer. ---8<---
+# briefing – changelog
+
+Written by tool-master. Newest version first.
+
+## 0.1 (2026-11-26) – first build
+
+Built by Briefing_Lauf_20261126-230808, run AgencyRun-20261126-2256 (run 030, wave 2), order `ops/queue/secretary/20261126-sec-10`
+(need after `20261126-sec-09`, which created the agent `briefing`; K4 ec55541). Replaces the withdrawn need sec-08 (operator: the
+maintaining agent first). Reason: lesson E-013 of secretary and rule 10 – the look at versions, own Active lines, active runs and open
+mail was done by hand before every answer.
+
+- `scripts/brief.py` 0.1: versions (start.sources), own `## Active` (start.active_entries), active runs (runner `## Active` and the
+  newest run log, K4 or – until the move – legacy-rules-repo; stale after 24 hours), open mail of all inboxes in one pass over all mail
+  roots (agencylib 0.2.7 functions; the same result as `mail open`), the Open section of the own state file; text and json.
+- `scripts/tests/test_brief.py`: 15 tests, made-up data, no git (`cd skills/briefing/scripts && python3 -m pytest tests -q`).
+- `references/interface.md`, `references/build.md`: by briefing. `SKILL.md` and `CHANGELOG.md`: this text, written by tool-master from the
+  draft in `references/draft-SKILL.md.txt` and `references/draft-CHANGELOG.md.txt` (writes: overlap, Finding F1 of ops/mail/secretary/188).
+- Open: other agents' `## Active` lines are not shown (build.md, open points).
