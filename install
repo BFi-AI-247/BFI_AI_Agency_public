@@ -1,0 +1,6 @@
+#!/bin/sh
+# Root entry of the skill install (K4 CLAUDE.md table: `install` – tool-master; skills/install/references/build.md open point 3).
+# Passes every argument unchanged to the script of the skill (maintainer tool-builder). Procedure and options: skills/install/SKILL.md.
+#   ./install apply --source <K4 clone> --target <repo clone> [--dry-run] …
+#   ./install check --source <K4 clone> --target <repo clone>
+exec python3 -I "$(dirname "$0")/skills/install/scripts/install.py" "$@"
